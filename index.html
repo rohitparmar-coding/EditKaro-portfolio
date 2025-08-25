@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro.in | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="main">
+        <!-- Header -->
+        <header>
+            <div class="navbar">
+                <div class="logo">Editkaro.in</div>
+
+                <!-- Checkbox Toggle -->
+                <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+                <label for="menu-toggle" class="menu-toggle">☰</label>
+
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#work">Work</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- hero section -->
+        <section id="home" class="hero__area">
+            <!-- Shapes -->
+            <div class="hero__shape">
+                <img class="circle" src="./image/circle.png" alt="circle">
+                <img class="circle-2" src="./image/circle_2.png" alt="circle">
+                <img class="square" src="./image/square.png" alt="square">
+                <img class="square-2" src="./image/square2.png" alt="square">
+                <img class="dot" src="./image/dot.png" alt="dot">
+                <img class="triangle" src="./image/triangle.png" alt="triangle">
+            </div>
+
+            <div class="container">
+                <div class="hero__content">
+                    <div class="hero_text">
+                        <h2 class="hero__title">
+                            <span>Social</span> Media <span>Marketing</span> & <span>Video</span> Editing Agency.
+                        </h2>
+                        <p>
+                            We craft visually stunning and engaging videos tailored to elevate your brand and captivate
+                            your audience.
+                        </p>
+                        <div class="hero__search">
+                              <a href="#portfolio"  class="btn-primary">View Our Work</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image (Right Side) -->
+                <div class="hero__thumb">
+                    <img src="./image/image.png" alt="hero image">
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="about" class="about">
+            <h2 class="about_us">About Us</h2>
+
+            <div class="container about-container">
+
+                <div class="about-left">
+                    <img class="about-circle" src="./image/circle.png" alt="circle background">
+                    <img class="about-left-img" src="./image/about_img.png" alt="About Editkaro.in">
+                </div>
+
+                <div class="about-right">
+
+                    <p>
+                        At <strong>Editkaro.in</strong>, we bring creativity and precision to video editing and
+                        social media marketing. Our team specializes in short-form reels, long-form content,
+                        gaming highlights, football edits, eCommerce ads, documentary storytelling, anime edits,
+                        and advanced color grading.
+                    </p>
+                    <p>
+                        We believe in delivering impactful visuals that engage audiences and elevate brands.
+                        Every frame we design is built to connect, inspire, and convert.
+                    </p>
+                    <a href="#portfolio"  class="btn-primary">View Our Work</a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- heading work -->
+        <h2 id="portfolio" class="View-Our-Work-heading">View Our Work</h2>
+        <!-- Filter Buttons -->  
+        <section id="work" class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="short">Short Form</button>
+            <button class="filter-btn" data-category="long">Long Form</button>
+            <button class="filter-btn" data-category="gaming">Gaming</button>
+            <button class="filter-btn" data-category="football">Football</button>
+            <button class="filter-btn" data-category="ads">Ads</button>
+            <button class="filter-btn" data-category="anime">Anime</button>
+            <button class="filter-btn" data-category="documentary">Documentary</button>
+        </section>
+          
+           
+        <section  class="portfolio">
+
+            <div class="card-grid-container">
+                <!-- Short Form -->
+                <div class="card" data-category="short">
+                    <iframe src="https://www.youtube.com/embed/5O0YDHiosD0" frameborder="0" allowfullscreen></iframe>
+                    <h3>Short Form Edit 1</h3>
+                </div>
+
+                <div class="card" data-category="short">
+                    <iframe src="https://www.youtube.com/embed/9bZkp7q19f0" frameborder="0" allowfullscreen></iframe>
+                    <h3>Short Form Edit 3</h3>
+                </div>
+
+                <!-- Long Form -->
+                <div class="card" data-category="long">
+                    <iframe src="https://www.youtube.com/embed/tgbNymZ7vqY" frameborder="0" allowfullscreen></iframe>
+                    <h3>Long Form Video 1</h3>
+                </div>
+                <div class="card" data-category="long">
+                    <iframe src="https://www.youtube.com/embed/3JZ_D3ELwOQ" frameborder="0" allowfullscreen></iframe>
+                    <h3>Long Form Video 2</h3>
+                </div>
+
+
+                <!-- Gaming -->
+                <div class="card" data-category="gaming">
+                    <iframe src="https://www.youtube.com/embed/aqz-KE-bpKQ" frameborder="0" allowfullscreen></iframe>
+                    <h3>Gaming Highlight 1</h3>
+                </div>
+                <div class="card" data-category="gaming">
+                    <iframe src="https://www.youtube.com/embed/LXb3EKWsInQ" frameborder="0" allowfullscreen></iframe>
+                    <h3>Gaming Highlight 2</h3>
+                </div>
+                <div class="card" data-category="gaming">
+                    <iframe src="https://www.youtube.com/embed/C0DPdy98e4c" frameborder="0" allowfullscreen></iframe>
+                    <h3>Gaming Highlight 3</h3>
+                </div>
+
+                <!-- Football -->
+                <div class="card" data-category="football">
+                    <iframe src="https://www.youtube.com/embed/1La4QzGeaaQ" frameborder="0" allowfullscreen></iframe>
+                    <h3>Football Edit 1</h3>
+                </div>
+                <div class="card" data-category="football">
+                    <iframe src="https://www.youtube.com/embed/5MgBikgcWnY" frameborder="0" allowfullscreen></iframe>
+                    <h3>Football Edit 2</h3>
+                </div>
+
+
+                <!-- Ads -->
+                <div class="card" data-category="ads">
+                    <iframe src="https://www.youtube.com/embed/J---aiyznGQ" frameborder="0" allowfullscreen></iframe>
+                    <h3>Ad Campaign 1</h3>
+                </div>
+
+                <!-- Anime -->
+                <div class="card" data-category="anime">
+                    <iframe src="https://www.youtube.com/embed/K4DyBUG242c" frameborder="0" allowfullscreen></iframe>
+                    <h3>Anime Edit 1</h3>
+                </div>
+                <div class="card" data-category="anime">
+                    <iframe src="https://www.youtube.com/embed/60ItHLz5WEA" frameborder="0" allowfullscreen></iframe>
+                    <h3>Anime Edit 2</h3>
+                </div>
+
+
+                <!-- Documentary -->
+                <div class="card" data-category="documentary">
+                    <iframe src="https://www.youtube.com/embed/Scxs7L0vhZ4" frameborder="0" allowfullscreen></iframe>
+                    <h3>Documentary Style 1</h3>
+                </div>
+
+                <div class="card" data-category="documentary">
+                    <iframe src="https://www.youtube.com/embed/M7lc1UVf-VE" frameborder="0" allowfullscreen></iframe>
+                    <h3>Documentary Style 3</h3>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Review section -->
+        <section id="review" class="review-section">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="review-container">
+
+                <!-- Card 1 -->
+                <div class="review-card">
+                    <p>"Editkaro.in transformed our ad campaigns! Their creative video edits gave us 3x better
+                        engagement."</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <h4>- Rajesh Kumar, eCommerce Store Owner</h4>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="review-card">
+                    <p>"The gaming edits and highlight reels they made for us went viral. Absolutely professional work!"
+                    </p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <h4>- Aman Singh, eSports Player</h4>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="review-card">
+                    <p>"Our documentary was edited with cinematic quality. Color grading and sound design were perfect."
+                    </p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="far fa-star"></i>
+                    </div>
+                    <h4>- Priya Sharma, Filmmaker</h4>
+                </div>
+
+            </div>
+        </section>
+
+           <!-- Contact section -->
+        <section id="contact" class="contact-section">
+            <div class="content-sec">
+                <!-- Left Form -->
+                <div class="contact-form">
+                    <h2>Get in touch</h2>
+                    <form action="#">
+                        <div class="input-row">
+                            <input type="text" placeholder="Name" required>
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea rows="6" placeholder="Message" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Right Info -->
+                <div class="contact-info">
+                    <h2>Contact us</h2>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>Address:</strong> 198 West 21th Street, Suite 721
+                        New York NY 10016</p>
+                    <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +1235 2355 89</p>
+                    <p><i class="fas fa-envelope"></i> <strong>Email:</strong> Editkaro@info.com</p>
+                    <p><i class="fas fa-globe"></i> <strong>Website:</strong> Editkaro.com</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-con">
+                <!-- Agency Logo & Address -->
+                <div class="footer-col">
+                    <div class="footer-logo">Editkaro.in</div>
+                </div>
+
+                <!-- Company Links -->
+                <div class="footer-col">
+                    <h4>Agency</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Social Media Marketing</a></li>
+                        <li><a href="#">Video Editing</a></li>
+                        <li><a href="#">Brand Strategy</a></li>
+                        <li><a href="#">Content Creation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div class="footer-col">
+                    <h4>Follow</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
